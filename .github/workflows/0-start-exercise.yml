@@ -19,7 +19,7 @@ jobs:
     if: |
       !github.event.repository.is_template
     name: Start Exercise
-    uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@1b3556ba573dca34f6b2cc37532c645c6fe9f5d3
+    uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@904f29a5aa21fb6ccd0ecbbd5e7b668fd92b9ff1
     with:
       exercise-title: "Getting Started with GitHub Copilot"
       intro-message: "Welcome to the exciting world of GitHub Copilot! 🚀 In this exercise, you'll unlock the potential of this AI-powered coding assistant to accelerate your development process. Let's dive in and have some fun exploring the future of coding together! 💻✨"
