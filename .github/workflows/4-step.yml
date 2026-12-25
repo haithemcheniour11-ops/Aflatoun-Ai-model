@@ -61,7 +61,7 @@ jobs:
       - name: Check for pytest keyphrase in requirements.txt
         id: check-for-pytest
         continue-on-error: true
-        uses: skills/action-keyphrase-checker@7f463836f6c105e85a182487ae4b628ff61cb904
+        uses: skills/action-keyphrase-checker@4771c016e1a66082db6bff148136b82689f7bd84
         with:
           text-file: requirements.txt
           keyphrase: pytest
