@@ -7,20 +7,23 @@ on:
     types:
       - closed
 
-permissions:
-  contents: write
-  actions: write
-  issues: write
+permissions: {}
 
 env:
   REVIEW_FILE: ".github/steps/x-review.md"
 
 jobs:
   find_exercise:
+    permissions:
+      issues: read
     name: Find Exercise Issue
-    uses: skills/exercise-toolkit/.github/workflows/find-exercise-issue.yml@v0.8.1
+    uses: skills/exercise-toolkit/.github/workflows/find-exercise-issue.yml@1b3556ba573dca34f6b2cc37532c645c6fe9f5d3
 
   post_review_content:
+    permissions:
+      contents: read
+      actions: write
+      issues: write
     name: Post review content
     needs: [find_exercise]
     runs-on: ubuntu-latest
@@ -30,24 +33,24 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
 
       - name: Get response templates
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           repository: skills/exercise-toolkit
           path: exercise-toolkit
-          ref: v0.8.1
+          ref: 1b3556ba573dca34f6b2cc37532c645c6fe9f5d3
 
       - name: Create comment - step finished - final review next
-        uses: GrantBirki/comment@v2.1.1
+        uses: GrantBirki/comment@608e41b19bc973020ec0e189ebfdae935d7fe0cc
         with:
           repository: ${{ env.ISSUE_REPOSITORY }}
           issue-number: ${{ env.ISSUE_NUMBER }}
           file: exercise-toolkit/markdown-templates/step-feedback/lesson-review.md
 
       - name: Create comment - add review content
-        uses: GrantBirki/comment@v2.1.1
+        uses: GrantBirki/comment@608e41b19bc973020ec0e189ebfdae935d7fe0cc
         with:
           repository: ${{ env.ISSUE_REPOSITORY }}
           issue-number: ${{ env.ISSUE_NUMBER }}
@@ -59,9 +62,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   finish_exercise:
+    permissions:
+      contents: write
+      issues: write
     name: Finish Exercise
     needs: [find_exercise, post_review_content]
-    uses: skills/exercise-toolkit/.github/workflows/finish-exercise.yml@v0.8.1
+    uses: skills/exercise-toolkit/.github/workflows/finish-exercise.yml@1b3556ba573dca34f6b2cc37532c645c6fe9f5d3
     with:
       issue-url: ${{ needs.find_exercise.outputs.issue-url }}
       exercise-title: "Getting Started with GitHub Copilot"

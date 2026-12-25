@@ -5,25 +5,30 @@ on:
     branches:
       - main
 
-permissions:
-  contents: write
-  actions: write
-  issues: write
+permissions: {}
 
 env:
   STEP_1_FILE: ".github/steps/1-step.md"
 
 jobs:
   start_exercise:
+    permissions:
+      contents: write
+      actions: write
+      issues: write
     if: |
       !github.event.repository.is_template
     name: Start Exercise
-    uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@v0.8.1
+    uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@1b3556ba573dca34f6b2cc37532c645c6fe9f5d3
     with:
       exercise-title: "Getting Started with GitHub Copilot"
       intro-message: "Welcome to the exciting world of GitHub Copilot! 🚀 In this exercise, you'll unlock the potential of this AI-powered coding assistant to accelerate your development process. Let's dive in and have some fun exploring the future of coding together! 💻✨"
 
   post_next_step_content:
+    permissions:
+      contents: read
+      actions: write
+      issues: write
     name: Post next step content
     runs-on: ubuntu-latest
     needs: [start_exercise]
@@ -33,19 +38,19 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
 
       - name: Get response templates
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: skills/exercise-toolkit
           path: exercise-toolkit
-          ref: v0.8.1
+          ref: 1b3556ba573dca34f6b2cc37532c645c6fe9f5d3
 
       - name: Create comment - add step content
-        uses: GrantBirki/comment@v2.1.1
+        uses: GrantBirki/comment@608e41b19bc973020ec0e189ebfdae935d7fe0cc
         with:
           repository: ${{ env.ISSUE_REPOSITORY }}
           issue-number: ${{ env.ISSUE_NUMBER }}
@@ -55,7 +60,7 @@ jobs:
             full_repo_name: ${{ github.repository }}
 
       - name: Create comment - watching for progress
-        uses: GrantBirki/comment@v2.1.1
+        uses: GrantBirki/comment@608e41b19bc973020ec0e189ebfdae935d7fe0cc
         with:
           repository: ${{ env.ISSUE_REPOSITORY }}
           issue-number: ${{ env.ISSUE_NUMBER }}

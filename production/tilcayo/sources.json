@@ -1,0 +1,56 @@
+{
+  "retrieved_on": "2026-12-25",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Phylogenomics and museomics reveal five distinct species of tiger cats in South America",
+      "creator": "Jonas Lescroart et al.",
+      "publisher": "Current Biology",
+      "published": "2026-10-05",
+      "url": "https://doi.org/10.1016/j.cub.2026.08.059",
+      "supporting_claims": [
+        "Complete genomes from 38 Leopardus individuals were analyzed.",
+        "Eight genomes were generated from museum specimens.",
+        "The tiger-cat complex contains five distinct species.",
+        "Leopardus tilcayo was described from the Bolivian Yungas."
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Tilcayo, el pequeño felino de los Yungas que sorprende al mundo de la mano de dos investigadores de la UMSA",
+      "creator": "Universidad Mayor de San Andrés",
+      "publisher": "UMSA",
+      "published": "2026-09-18",
+      "url": "https://www.umsa.bo/en/umsa-noticias-destacadas/-/asset_publisher/UusyASHyolnR/content/tilcayo-el-pequeno-felino-de-los-yungas-que-sorprende-al-mundo-de-la-mano-de-dos-investigadores-de-la-umsa/20142",
+      "supporting_claims": [
+        "Tilcayo is a name already used by local Yungas communities.",
+        "The type locality is Nor Yungas, La Paz, at approximately 1,570 m.",
+        "The lineage split estimate is about 1.4 million years.",
+        "Distribution, wild population, and habitat needs require further study."
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Meet the First New Cat Species Discovered in 100 Years",
+      "creator": "Jason Bittel",
+      "publisher": "National Geographic",
+      "published": "2026-09-17",
+      "url": "https://www.nationalgeographic.com/animals/article/meet-the-first-new-cat-species-discovered-in-100-years",
+      "supporting_claims": [
+        "Visual differences prompted questions but did not alone establish species status.",
+        "Genomic analysis placed the cat as a distinct lineage."
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "New wild cat species discovered - with only one known living member",
+      "creator": "Helen Briggs",
+      "publisher": "BBC News",
+      "published": "2026-09-17",
+      "url": "https://www.bbc.com/news/articles/c6x2zgv9rr4ro",
+      "supporting_claims": [
+        "Independent reporting corroborates the scientific identification and conservation context."
+      ]
+    }
+  ]
+}

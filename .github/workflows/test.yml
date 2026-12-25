@@ -1,0 +1,28 @@
+name: Test local studio
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - name: Install Python dependencies
+        run: |
+          python -m venv .venv
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+          .venv/bin/python -m pip install -r requirements.txt
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Install Remotion dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Type-check Remotion
+        working-directory: remotion
+        run: npm run typecheck

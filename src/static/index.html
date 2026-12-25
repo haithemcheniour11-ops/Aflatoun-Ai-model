@@ -1,50 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mergington High School Activities</title>
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>REPLAY AI Content Studio</title>
+    <link rel="stylesheet" href="/static/styles.css" />
   </head>
   <body>
-    <header>
-      <h1>Mergington High School</h1>
-      <h2>Extracurricular Activities</h2>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">LOCAL VIDEO WORKFLOW</p>
+        <h1>REPLAY AI Content Studio</h1>
+        <p class="subhead">
+          Research, script, create, and render locally—then prepare a human-review package.
+        </p>
+      </div>
+      <span class="local-badge">Local-first · No publishing</span>
     </header>
 
     <main>
-      <section id="activities-container">
-        <h3>Available Activities</h3>
-        <div id="activities-list">
-          <!-- Activities will be loaded here -->
-          <p>Loading activities...</p>
+      <section class="panel diagnostics-panel" aria-labelledby="diagnostics-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">READ-ONLY CHECK</p>
+            <h2 id="diagnostics-heading">Setup diagnostics</h2>
+          </div>
+          <button id="diagnostics-button" class="secondary" type="button">
+            Check setup
+          </button>
+        </div>
+        <p class="muted">
+          This read-only check does not edit projects, download assets, or publish.
+        </p>
+        <div id="diagnostics" class="status-grid" aria-live="polite">
+          <p class="muted">Run diagnostics to check this machine.</p>
         </div>
       </section>
 
-      <section id="signup-container">
-        <h3>Sign Up for an Activity</h3>
-        <form id="signup-form">
-          <div class="form-group">
-            <label for="email">Student Email:</label>
-            <input type="email" id="email" required placeholder="your-email@mergington.edu" />
+      <section class="panel" aria-labelledby="research-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">STAGE 1 · OPTIONAL WEB RESEARCH</p>
+            <h2 id="research-heading">Find sources to review</h2>
           </div>
-          <div class="form-group">
-            <label for="activity">Select Activity:</label>
-            <select id="activity" required>
-              <option value="">-- Select an activity --</option>
-              <!-- Activity options will be loaded here -->
-            </select>
-          </div>
-          <button type="submit">Sign Up</button>
+        </div>
+        <p class="muted">
+          Searches Wikipedia's public API. Search snippets are leads, not verified facts.
+          Open and check sources yourself before selecting them for a script.
+        </p>
+        <form id="research-form" class="inline-form">
+          <label class="sr-only" for="research-query">Research topic</label>
+          <input id="research-query" maxlength="200" placeholder="Topic to research" required />
+          <button id="research-button" type="submit">Search sources</button>
         </form>
-        <div id="message" class="hidden"></div>
+        <div id="research-results" class="stack" aria-live="polite"></div>
+        <p id="research-status" class="notice" role="status"></p>
+      </section>
+
+      <section class="panel brief-panel" aria-labelledby="brief-heading">
+        <p class="eyebrow">STAGE 2 · LOCAL GRANITE</p>
+        <h2 id="brief-heading">Describe your video</h2>
+        <p class="muted">
+          Your topic and selected source snippets are sent only to the configured
+          loopback Ollama service. Generation is not sent to a cloud model.
+        </p>
+        <form id="brief-form">
+          <label for="brief">Video brief</label>
+          <textarea
+            id="brief"
+            name="brief"
+            rows="7"
+            maxlength="12000"
+            placeholder="Describe the topic, audience, tone, key points, and desired length."
+            required
+          ></textarea>
+          <div class="form-footer">
+            <span id="brief-count" class="muted">0 / 12,000</span>
+            <button id="plan-button" type="submit">Create storyboard</button>
+          </div>
+        </form>
+        <p id="plan-status" class="notice" role="status"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="assets-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">STAGE 3 · VISUALS AND RIGHTS</p>
+            <h2 id="assets-heading">Manage images</h2>
+          </div>
+          <button id="assets-refresh" class="secondary" type="button">Refresh assets</button>
+        </div>
+        <p id="asset-mode-note" class="muted">
+          Local-only assets are the default. Rights and credits must be reviewed before use.
+        </p>
+        <details>
+          <summary>Add a local image you have rights to use</summary>
+          <form id="asset-import-form" class="stack">
+            <label for="asset-file">Image file (JPEG, PNG, or WebP; 10 MiB max)</label>
+            <input id="asset-file" type="file" accept="image/jpeg,image/png,image/webp" required />
+            <div class="field-grid">
+              <label>Title<input id="asset-title" maxlength="300" required /></label>
+              <label>Creator / author<input id="asset-creator" maxlength="300" required /></label>
+              <label>Source page URL<input id="asset-source-page" type="url" required /></label>
+              <label>Direct source URL<input id="asset-direct-source" type="url" required /></label>
+              <label>License
+                <select id="asset-license">
+                  <option value="CC0 1.0">CC0 1.0</option>
+                  <option value="CC BY 4.0">CC BY 4.0</option>
+                  <option value="CC BY-SA 4.0">CC BY-SA 4.0</option>
+                  <option value="Public Domain Mark 1.0">Public Domain Mark 1.0</option>
+                  <option value="Adobe Stock Standard License">Adobe Stock Standard License</option>
+                </select>
+              </label>
+            </div>
+            <label class="approval-check">
+              <input id="asset-rights-confirmed" type="checkbox" required />
+              I verified this source and have permission to use this image under the selected license.
+            </label>
+            <button id="asset-import-button" type="submit">Import image locally</button>
+          </form>
+        </details>
+        <details>
+          <summary>Search Wikimedia Commons (optional; requires web assets enabled)</summary>
+          <form id="asset-search-form" class="inline-form">
+            <label class="sr-only" for="asset-query">Image search query</label>
+            <input id="asset-query" maxlength="160" placeholder="Search Commons" required />
+            <button id="asset-search-button" type="submit">Search licensed images</button>
+          </form>
+          <div id="asset-search-results" class="stack"></div>
+          <p class="muted">Candidate downloads are user-triggered and rechecked against current Commons license metadata.</p>
+        </details>
+        <details>
+          <summary>Browse Adobe Stock (manual licensing)</summary>
+          <form id="adobe-stock-search-form" class="inline-form">
+            <label class="sr-only" for="adobe-stock-query">Adobe Stock search query</label>
+            <input id="adobe-stock-query" maxlength="160" value="sketch library" required />
+            <button id="adobe-stock-search-button" type="submit">Open Adobe Stock search</button>
+          </form>
+          <p class="muted">
+            Opens Adobe Stock in a new tab; this app does not sign in, search through an API, license, or download previews.
+            License the non-editorial asset in Adobe, download the licensed file, then import it above and verify its license record.
+            Select Adobe Stock Standard License only if that is the license you actually obtained.
+          </p>
+          <a id="adobe-stock-open-link" href="https://stock.adobe.com/search?filters%5Bcontent_type%3Aphoto%5D=1&amp;filters%5Bcontent_type%3Aillustration%5D=1&amp;filters%5Bcontent_type%3Azip_vector%5D=1&amp;filters%5Bcontent_type%3Avideo%5D=0&amp;filters%5Bcontent_type%3Atemplate%5D=0&amp;filters%5Bcontent_type%3A3d%5D=0&amp;filters%5Bcontent_type%3Aaudio%5D=0&amp;filters%5Binclude_stock_enterprise%5D=0&amp;filters%5Bis_editorial%5D=0&amp;filters%5Bcontent_type%3Aimage%5D=1&amp;filters%5Bfree_collection%5D=0&amp;k=sketch+library&amp;order=relevance&amp;limit=100&amp;search_type=filter-select&amp;search_page=1&amp;price%5B%24%5D=1&amp;get_facets=1" target="_blank" rel="noopener noreferrer">Open current Adobe Stock search</a>
+          <p class="muted">
+            <a href="https://stock.adobe.com/license-terms" target="_blank" rel="noopener noreferrer">Adobe Stock license terms</a>
+            · <a href="https://stock.adobe.com/Dashboard/LicenseHistory" target="_blank" rel="noopener noreferrer">Adobe Stock License History</a>
+          </p>
+        </details>
+        <div id="asset-list" class="stack" aria-live="polite"></div>
+        <p id="asset-status" class="notice" role="status"></p>
+      </section>
+
+      <section id="storyboard-panel" class="panel hidden" aria-labelledby="storyboard-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">STAGE 4 · SCRIPT AND STORYBOARD</p>
+            <h2 id="storyboard-heading">Review and edit the plan</h2>
+          </div>
+        </div>
+        <p class="muted">
+          Choose per-shot renderers in the JSON. Only rendered output is reported as
+          successful; unavailable renderer requests are labeled as fallbacks.
+        </p>
+        <div id="shot-assets" class="stack"></div>
+        <label for="storyboard">Structured plan (editable JSON)</label>
+        <textarea id="storyboard" class="json-editor" rows="22" spellcheck="false"></textarea>
+        <label class="approval-check">
+          <input id="sources-approved" type="checkbox" />
+          I checked every cited source and factual claim in the plan (or there are none).
+        </label>
+        <label class="approval-check">
+          <input id="include-narration" type="checkbox" checked />
+          Generate narration with an installed offline Windows voice when available.
+        </label>
+        <label class="approval-check">
+          <input id="render-approved" type="checkbox" />
+          I reviewed this storyboard and approve rendering it locally.
+        </label>
+        <p class="muted">
+          A requested AniCraft or EffectCraft mutation requires a separate confirmation
+          showing the discovered MCP tool and exact arguments. A denied operation stops.
+        </p>
+        <button id="render-button" type="button" disabled>Approve storyboard &amp; render</button>
+      </section>
+
+      <section id="job-panel" class="panel hidden" aria-labelledby="job-heading">
+        <p class="eyebrow">STAGE 5 · LOCAL RENDER</p>
+        <h2 id="job-heading">Progress</h2>
+        <p id="job-status" role="status"></p>
+        <button id="cancel-job" class="danger" type="button">Cancel render</button>
+        <div id="tool-approval" class="approval-box hidden">
+          <h3>Confirm this exact MCP operation</h3>
+          <p class="muted">
+            This tool and argument object were discovered/generated for this shot. Approve
+            only if the operation is intended.
+          </p>
+          <p><strong>Tool:</strong> <code id="tool-name"></code></p>
+          <pre id="tool-arguments"></pre>
+          <div class="button-row">
+            <button id="approve-tool" type="button">Approve operation</button>
+            <button id="deny-tool" class="danger" type="button">Deny and stop</button>
+          </div>
+        </div>
+        <pre id="job-result" class="result-box"></pre>
+        <p id="job-paths" class="muted"></p>
+        <div id="review-output" class="hidden">
+          <p class="eyebrow">STAGE 6 · HUMAN REVIEW</p>
+          <h3>Ready for team review—not published</h3>
+          <video id="video-preview" controls playsinline preload="metadata"></video>
+          <div id="review-links" class="button-row"></div>
+          <p class="muted">No upload was made. Review the video and checklist; any manual YouTube upload should start Private and remain private until an authorized team member approves it.</p>
+        </div>
+        <h3>Recent job events</h3>
+        <ul id="job-events" class="events"></ul>
+      </section>
+
+      <section class="panel" aria-labelledby="analytics-heading">
+        <p class="eyebrow">STAGE 7 · LEARN FROM AUTHORIZED DATA</p>
+        <h2 id="analytics-heading">Review performance exports</h2>
+        <p class="muted">
+          Import your own authorized YouTube Studio CSV export. The app stores aggregate
+          metrics and suggests reviewed experiments; it does not scrape accounts or
+          claim that a creative change caused a result.
+        </p>
+        <form id="analytics-form" class="inline-form">
+          <label class="sr-only" for="analytics-file">YouTube analytics CSV file</label>
+          <input id="analytics-file" type="file" accept=".csv,text/csv" required />
+          <button id="analytics-button" type="submit">Analyze CSV locally</button>
+        </form>
+        <pre id="analytics-result" class="result-box" aria-live="polite"></pre>
+        <p id="analytics-status" class="notice" role="status"></p>
+      </section>
+
+      <section class="panel outputs-panel" aria-labelledby="outputs-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LOCAL FILES</p>
+            <h2 id="outputs-heading">Recent outputs</h2>
+          </div>
+          <button id="outputs-button" class="secondary" type="button">Refresh</button>
+        </div>
+        <ul id="outputs" class="outputs-list">
+          <li class="muted">No completed videos found.</li>
+        </ul>
       </section>
     </main>
 
     <footer>
-      <p>&copy; 2023 Mergington High School</p>
+      <p>
+        Runs locally. Public publishing is not implemented. Review every video before
+        any manual upload; generated media and logs stay under the configured output.
+      </p>
     </footer>
-
-    <script src="app.js"></script>
+    <script src="/static/app.js" defer></script>
   </body>
 </html>

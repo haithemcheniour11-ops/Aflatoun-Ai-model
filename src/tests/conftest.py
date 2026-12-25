@@ -12,4 +12,8 @@ def client():
     """
     Provides a TestClient instance for testing the FastAPI application.
     """
-    return TestClient(app)
+    return TestClient(
+        app,
+        base_url="http://127.0.0.1:8000",
+        client=("127.0.0.1", 50000),
+    )

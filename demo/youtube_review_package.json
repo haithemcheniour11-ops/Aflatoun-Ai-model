@@ -1,0 +1,17 @@
+{
+  "status": "needs-human-review",
+  "video": "C:\\Users\\lenovo\\.copilot\\repos\\copilot-worktrees\\skills-getting-started-with-github-copilot\\haithemcheniour11-ops-..7ca79387\\output\\jobs\\d21787f4d42c4f7e99e2ff82882bcad8\\final.mp4",
+  "title": "The AI Content Studio",
+  "description": "One topic. Local AI. Research, script, visuals, local system voice, render, human review, and optional future insights. This sample demonstrates the local workflow; it reports no performance metrics and performs no publishing.",
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "sources": [],
+  "fact_claims": [],
+  "assets": [],
+  "youtube": {
+    "upload_integration": "not implemented; manual upload only",
+    "privacy_recommendation": "private until a team member approves",
+    "public_upload_enabled": false,
+    "ai_disclosure": "Review current YouTube disclosure rules and disclose synthetic content when required."
+  }
+}

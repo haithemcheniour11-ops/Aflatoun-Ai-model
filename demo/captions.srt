@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,750
+One topic. Local AI.
+
+2
+00:00:03,750 --> 00:00:07,500
+Research sources are reviewed before facts are used.
+
+3
+00:00:07,500 --> 00:00:11,250
+A script becomes an ordered storyboard.
+
+4
+00:00:11,250 --> 00:00:15,000
+Original vector graphics bring each scene to life.
+
+5
+00:00:15,000 --> 00:00:18,750
+A local system voice adds narration.
+
+6
+00:00:18,750 --> 00:00:22,500
+Remotion and FFmpeg assemble a vertical Reel.
+
+7
+00:00:22,500 --> 00:00:26,250
+A person reviews before anything goes public.
+
+8
+00:00:26,250 --> 00:00:30,815
+Learn, improve, repeat. When data is available, insights can guide a future draft.

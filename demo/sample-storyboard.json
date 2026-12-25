@@ -1,0 +1,114 @@
+{
+  "title": "The AI Content Studio",
+  "script": "One topic. Local AI. Research, script, visuals, local system voice, render, human review, and optional future insights. This sample demonstrates the local workflow; it reports no performance metrics and performs no publishing.",
+  "fps": 30,
+  "shots": [
+    {
+      "id": "topic-01",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "topic",
+      "on_screen_text": [
+        "ONE TOPIC."
+      ],
+      "design_notes": "A single glowing topic token enters a dark navy field; original procedural vector motion.",
+      "asset_searches": [],
+      "narration": "One topic. Local AI.",
+      "asset_id": null
+    },
+    {
+      "id": "research-02",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "research",
+      "on_screen_text": [
+        "RESEARCH."
+      ],
+      "design_notes": "Source cards slide in and receive a clear checked mark; depicts review workflow, not sample-specific claims.",
+      "asset_searches": [],
+      "narration": "Research sources are reviewed before facts are used.",
+      "asset_id": null
+    },
+    {
+      "id": "storyboard-03",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "storyboard",
+      "on_screen_text": [
+        "SCRIPT. STORYBOARD."
+      ],
+      "design_notes": "Three scene panels connect into a compact storyboard timeline.",
+      "asset_searches": [],
+      "narration": "A script becomes an ordered storyboard.",
+      "asset_id": null
+    },
+    {
+      "id": "visuals-04",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "visuals",
+      "on_screen_text": [
+        "ORIGINAL VISUALS."
+      ],
+      "design_notes": "Bright geometric shapes assemble from simple vector elements; no external images.",
+      "asset_searches": [],
+      "narration": "Original vector graphics bring each scene to life.",
+      "asset_id": null
+    },
+    {
+      "id": "voice-05",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "voice",
+      "on_screen_text": [
+        "LOCAL VOICE."
+      ],
+      "design_notes": "A microphone icon and animated waveform pulse gently.",
+      "asset_searches": [],
+      "narration": "A local system voice adds narration.",
+      "asset_id": null
+    },
+    {
+      "id": "render-06",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "render",
+      "on_screen_text": [
+        "RENDERED REEL."
+      ],
+      "design_notes": "A vertical phone frame fills as the progress bar advances.",
+      "asset_searches": [],
+      "narration": "Remotion and FFmpeg assemble a vertical Reel.",
+      "asset_id": null
+    },
+    {
+      "id": "review-07",
+      "duration_seconds": 3.75,
+      "renderer": "remotion",
+      "stage": "review",
+      "on_screen_text": [
+        "REVIEW BEFORE PUBLISH."
+      ],
+      "design_notes": "A person reviews the ready-to-review storyboard; checkmark means review is required, not completed.",
+      "asset_searches": [],
+      "narration": "A person reviews before anything goes public.",
+      "asset_id": null
+    },
+    {
+      "id": "endcard-08",
+      "duration_seconds": 4.564671201814061,
+      "renderer": "remotion",
+      "stage": "endcard",
+      "on_screen_text": [
+        "THE AI CONTENT STUDIO"
+      ],
+      "design_notes": "Use the studio end card and original brand mark; show no performance graph or invented metrics.",
+      "asset_searches": [],
+      "narration": "Learn, improve, repeat. When data is available, insights can guide a future draft.",
+      "asset_id": null
+    }
+  ],
+  "clarifications": [],
+  "research_sources": [],
+  "fact_claims": []
+}

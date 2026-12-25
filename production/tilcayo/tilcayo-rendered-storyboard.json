@@ -1,0 +1,219 @@
+{
+  "title": "A New Wild Cat Discovered — But How Did We Miss It?",
+  "script": "Science didn't know this cat. People in the Yungas already called it that. It looked different. Looks were not enough. Cloud forest. A place, not a range map. DNA showed 5 tiger cat species. It split about 1.4 million years ago. The new part is the genetic evidence. Full range. Population. Habitat needs. Never new to its forest. New to science.",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "id": "known-by-name",
+      "duration_seconds": 3.5,
+      "renderer": "remotion",
+      "camera_move": "fast-zoom",
+      "stage": "topic",
+      "on_screen_text": [
+        "IT HAD A NAME.",
+        "Science didn't know this cat."
+      ],
+      "design_notes": "Open with a fast, centered zoom over a warm cream field. Original vector cloud-forest layers reveal a more carefully shaped wild-cat silhouette, then a coral question mark snaps into view. Keep the title in the top safe area and the short narration subtitle at the bottom. Use no photograph, music, or visual claim about unknown local knowledge.",
+      "asset_searches": [],
+      "narration": "Science didn't know this cat.",
+      "asset_id": null
+    },
+    {
+      "id": "local-name",
+      "duration_seconds": 4.0,
+      "renderer": "remotion",
+      "camera_move": "slow-zoom-in",
+      "stage": "storyboard",
+      "on_screen_text": [
+        "TILCAYO",
+        "People in the Yungas already called it that."
+      ],
+      "design_notes": "Ease toward a cream field-note card. Write TILCAYO in large navy lettering; add a restrained teal underline and the same original cat silhouette. Preserve the distinction between a community name and scientific classification. Keep a generous frame margin.",
+      "asset_searches": [],
+      "narration": "People in the Yungas already called it that.",
+      "asset_id": null
+    },
+    {
+      "id": "clue-not-proof",
+      "duration_seconds": 4.5,
+      "renderer": "remotion",
+      "camera_move": "quick-slide",
+      "stage": "research",
+      "on_screen_text": [
+        "A CLUE IS NOT PROOF",
+        "It looked different. Looks were not enough."
+      ],
+      "design_notes": "Slide two balanced cream comparison cards into view. Use matching generic cat silhouettes and a few abstract coral markings; sweep an outlined teal magnifier between them. Label the visual observation as a clue, not proof. Do not present the schematic markings as measured anatomy.",
+      "asset_searches": [],
+      "narration": "It looked different. Looks were not enough.",
+      "asset_id": null
+    },
+    {
+      "id": "type-locality",
+      "duration_seconds": 4.0,
+      "renderer": "remotion",
+      "camera_move": "move-up",
+      "stage": "visuals",
+      "on_screen_text": [
+        "BOLIVIA'S YUNGAS",
+        "Cloud forest. A place, not a range map."
+      ],
+      "design_notes": "Move upward across an original schematic South America graphic, highlight Bolivia in teal, and pulse a coral point for the reported Nor Yungas locality. Keep the visible label SCHEMATIC and avoid drawing a species range. Use only simple procedural vector shapes.",
+      "asset_searches": [],
+      "narration": "Cloud forest. A place, not a range map.",
+      "asset_id": null
+    },
+    {
+      "id": "genome-comparison",
+      "duration_seconds": 5.0,
+      "renderer": "remotion",
+      "camera_move": "move-right",
+      "stage": "research",
+      "on_screen_text": [
+        "38 GENOMES",
+        "DNA showed 5 tiger cat species."
+      ],
+      "design_notes": "Reveal 38 original dots sequentially, with eight coral dots marking museum samples and the remaining dots teal. Connect them into a simple five-branch diagram. Label the sample count and museum subset. The illustration is explanatory, not the study's exact phylogenetic tree.",
+      "asset_searches": [],
+      "narration": "DNA showed 5 tiger cat species.",
+      "asset_id": null
+    },
+    {
+      "id": "tilcayo-branch",
+      "duration_seconds": 4.5,
+      "renderer": "remotion",
+      "camera_move": "zoom-out",
+      "stage": "storyboard",
+      "on_screen_text": [
+        "ITS OWN BRANCH",
+        "It split about 1.4 million years ago."
+      ],
+      "design_notes": "Start close on the coral-highlighted lineage, then zoom out to reveal the simple navy branch diagram. Show Leopardus tilcayo in italic lettering and a restrained timeline. Retain the word ABOUT; do not imply an exact date or invent physical traits.",
+      "asset_searches": [],
+      "narration": "It split about 1.4 million years ago.",
+      "asset_id": null
+    },
+    {
+      "id": "not-first-sighting",
+      "duration_seconds": 4.5,
+      "renderer": "remotion",
+      "camera_move": "quick-slide",
+      "stage": "review",
+      "on_screen_text": [
+        "NOT A NEW SIGHTING",
+        "The new part is the genetic evidence."
+      ],
+      "design_notes": "Quickly slide in a local-name card and a genomic-evidence card. Link them with one teal stroke; keep the distinction explicit: the new evidence is genomic, not a claim that local people had never seen the cat. Use no people or external media.",
+      "asset_searches": [],
+      "narration": "The new part is the genetic evidence.",
+      "asset_id": null
+    },
+    {
+      "id": "open-questions",
+      "duration_seconds": 4.5,
+      "renderer": "remotion",
+      "camera_move": "move-left",
+      "stage": "insights",
+      "on_screen_text": [
+        "STILL UNKNOWN",
+        "Full range. Population. Habitat needs."
+      ],
+      "design_notes": "Move left across three cream question cards: full range, population, and habitat needs. Keep all as open research questions with no checkmarks, invented counts, boundaries, or conservation category.",
+      "asset_searches": [],
+      "narration": "Full range. Population. Habitat needs.",
+      "asset_id": null
+    },
+    {
+      "id": "better-map-of-life",
+      "duration_seconds": 5.0,
+      "renderer": "remotion",
+      "camera_move": "slow-zoom-in",
+      "stage": "endcard",
+      "on_screen_text": [
+        "WHAT DOES THE MAP MISS?",
+        "Never new to its forest. New to science."
+      ],
+      "design_notes": "Ease in on the original cat silhouette beside the highlighted branch. Hold the final two lines on a quiet cream field, with navy type and one coral accent. Keep all content within safe margins. Use no external photos, music, or unsupported claims.",
+      "asset_searches": [],
+      "narration": "Never new to its forest. New to science.",
+      "asset_id": null
+    }
+  ],
+  "clarifications": [],
+  "research_sources": [
+    {
+      "source_id": "s1",
+      "title": "Phylogenomics and museomics reveal five distinct species of tiger cats in South America",
+      "url": "https://doi.org/10.1016/j.cub.2026.08.059",
+      "excerpt": "Peer-reviewed 2026 study: complete genomes from 38 Leopardus individuals, eight museum specimens, five distinct tiger-cat-complex species, and description of Leopardus tilcayo from the Bolivian Yungas.",
+      "retrieved_at": "2026-12-25T00:00:00Z",
+      "source_type": "web",
+      "verified_by_user": true
+    },
+    {
+      "source_id": "s2",
+      "title": "Tilcayo, el pequeño felino de los Yungas que sorprende al mundo de la mano de dos investigadores de la UMSA",
+      "url": "https://www.umsa.bo/en/umsa-noticias-destacadas/-/asset_publisher/UusyASHyolnR/content/tilcayo-el-pequeno-felino-de-los-yungas-que-sorprende-al-mundo-de-la-mano-de-dos-investigadores-de-la-umsa/20142",
+      "excerpt": "UMSA reports Tilcayo as a name used by Yungas communities; type locality Nor Yungas, La Paz, about 1,570 m; estimated lineage split about 1.4 million years; range, population and habitat needs remain to be studied.",
+      "retrieved_at": "2026-12-25T00:00:00Z",
+      "source_type": "web",
+      "verified_by_user": true
+    },
+    {
+      "source_id": "s3",
+      "title": "Meet the First New Cat Species Discovered in 100 Years",
+      "url": "https://www.nationalgeographic.com/animals/article/meet-the-first-new-cat-species-discovered-in-100-years",
+      "excerpt": "A visual pattern difference prompted questions, while genomic analysis established the distinct lineage.",
+      "retrieved_at": "2026-12-25T00:00:00Z",
+      "source_type": "web",
+      "verified_by_user": true
+    }
+  ],
+  "fact_claims": [
+    {
+      "claim_id": "local-name",
+      "statement": "Tilcayo was already a name used by local Yungas communities.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "claim_id": "genomic-evidence",
+      "statement": "Genome comparison supported recognition of Leopardus tilcayo as a distinct species; visual difference alone was only a clue.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "claim_id": "type-locality",
+      "statement": "The reported type locality is Nor Yungas, La Paz, at approximately 1,570 meters.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "claim_id": "genome-sample",
+      "statement": "The study analyzed complete genomes from 38 Leopardus individuals, including eight museum specimens, and resolved five distinct tiger-cat species.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "claim_id": "lineage-estimate",
+      "statement": "The lineage split estimate is approximately 1.4 million years.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "claim_id": "research-gaps",
+      "statement": "The full distribution, wild population, and habitat needs remain to be studied.",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ]
+}
