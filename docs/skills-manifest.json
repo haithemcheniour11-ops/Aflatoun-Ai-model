@@ -1,0 +1,43 @@
+{
+  "project_skills": [
+    {
+      "name": "replay-content-studio",
+      "version": "1.0.0",
+      "source": "Original project-authored guidance",
+      "path": ".agents/skills/replay-content-studio/SKILL.md",
+      "license": "MIT (repository LICENSE)",
+      "purpose": "Local-only generation, source and asset rights, captions, human review, and truthful output reporting",
+      "runtime": "The app reads SKILL.md and embeds its text in Granite's local system prompt; Ollama does not auto-discover skills."
+    },
+    {
+      "name": "anicraft-whiteboard",
+      "version": "1.0.0",
+      "source": "Original project-authored guidance",
+      "path": ".agents/skills/anicraft-whiteboard/SKILL.md",
+      "license": "MIT (repository LICENSE)",
+      "purpose": "Project-specific U-angle conventions, board preservation, untrusted board content, and mutation approval",
+      "runtime": "The app injects this guidance into Granite's Anicraft prompt; it does not provide Anicraft access."
+    },
+    {
+      "name": "replay-studio-interface",
+      "version": "1.0.0",
+      "source": "Original project-authored guidance",
+      "path": ".agents/skills/replay-studio-interface/SKILL.md",
+      "license": "MIT (repository LICENSE)",
+      "purpose": "Build safe external interfaces against the local OpenAPI contract",
+      "runtime": "Contributor-facing project skill; not injected into Granite's generation prompt."
+    }
+  ],
+  "reviewed_external_candidates": [
+    {
+      "repository": "remotion-dev/skills",
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "source": "https://github.com/remotion-dev/skills/tree/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "license": "No GitHub-detected license; reuse/redistribution rights unverified",
+      "maintenance_evidence": "Commit authored 2026-12-14; repository pushed 2026-12-21. Popularity is not treated as a safety signal.",
+      "status": "Inspected, not copied or installed",
+      "purpose": "Remotion captions and rendering guidance",
+      "reason": "The repository has no verified license, and Agent Finder requires the user to select an exact result before installation."
+    }
+  ]
+}

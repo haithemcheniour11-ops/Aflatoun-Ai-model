@@ -1,0 +1,85 @@
+{
+  "status": "needs-human-review",
+  "video": "C:\\REPLAY\\Aflatoun\\output\\jobs\\4367741eea9848c1841657fcb3c0535d\\final.mp4",
+  "title": "A New Wild Cat Discovered — But How Did We Miss It?",
+  "description": "Science didn't know this cat. People in the Yungas already called it that. It looked different. Looks were not enough. Cloud forest. A place, not a range map. DNA showed 5 tiger cat species. It split about 1.4 million years ago. The new part is the genetic evidence. Full range. Population. Habitat needs. Never new to its forest. New to science.",
+  "aspect_ratio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sources": [
+    {
+      "source_id": "s1",
+      "title": "Phylogenomics and museomics reveal five distinct species of tiger cats in South America",
+      "url": "https://doi.org/10.1016/j.cub.2026.08.059",
+      "retrieved_at": "2026-12-25T00:00:00+00:00",
+      "verified_by_user": true
+    },
+    {
+      "source_id": "s2",
+      "title": "Tilcayo, el pequeño felino de los Yungas que sorprende al mundo de la mano de dos investigadores de la UMSA",
+      "url": "https://www.umsa.bo/en/umsa-noticias-destacadas/-/asset_publisher/UusyASHyolnR/content/tilcayo-el-pequeno-felino-de-los-yungas-que-sorprende-al-mundo-de-la-mano-de-dos-investigadores-de-la-umsa/20142",
+      "retrieved_at": "2026-12-25T00:00:00+00:00",
+      "verified_by_user": true
+    },
+    {
+      "source_id": "s3",
+      "title": "Meet the First New Cat Species Discovered in 100 Years",
+      "url": "https://www.nationalgeographic.com/animals/article/meet-the-first-new-cat-species-discovered-in-100-years",
+      "retrieved_at": "2026-12-25T00:00:00+00:00",
+      "verified_by_user": true
+    }
+  ],
+  "fact_claims": [
+    {
+      "claim_id": "local-name",
+      "statement": "Tilcayo was already a name used by local Yungas communities.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "claim_id": "genomic-evidence",
+      "statement": "Genome comparison supported recognition of Leopardus tilcayo as a distinct species; visual difference alone was only a clue.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "claim_id": "type-locality",
+      "statement": "The reported type locality is Nor Yungas, La Paz, at approximately 1,570 meters.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "claim_id": "genome-sample",
+      "statement": "The study analyzed complete genomes from 38 Leopardus individuals, including eight museum specimens, and resolved five distinct tiger-cat species.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "claim_id": "lineage-estimate",
+      "statement": "The lineage split estimate is approximately 1.4 million years.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "claim_id": "research-gaps",
+      "statement": "The full distribution, wild population, and habitat needs remain to be studied.",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ],
+  "assets": [],
+  "youtube": {
+    "upload_integration": "not implemented; manual upload only",
+    "privacy_recommendation": "private until a team member approves",
+    "public_upload_enabled": false,
+    "ai_disclosure": "Review current YouTube disclosure rules and disclose synthetic content when required."
+  }
+}

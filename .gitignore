@@ -40,3 +40,29 @@ Thumbs.db
 .actrc*
 
 __pycache__/
+
+# Local configuration, dependencies, caches, logs, and generated media
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+remotion/node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+output/
+assets/
+*.cache
+*.part
+*.tmp
+*.mp4
+!demo/sample-reel.mp4
+!production/tilcayo/tilcayo-reel.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+published-updates/
